@@ -56,34 +56,37 @@
 
 # [-----------------------------------------------------------------------]
 
-# matrix = [
-#     [1, 2, 3],
-#     [4, 5, 6],
-#     [7, 8, 9]
-# ]
+matrix = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
 
-# for row in range(len(matrix)):
-#     for value in range(len(matrix[row])):
-#         print(matrix[value][row], end=" ")
-#     print()
+for row in range(len(matrix)):
+    for value in range(len(matrix[row])):
+        print(matrix[value][row], end=" ")
+    print()
 
 # [-----------------------------------------------------------------------]
 
 # making matrix
 
-row=int(input("enter no of row:-"))
-col=int(input("enter no of colomn:-"))
-matrix=[]
+# row=int(input("enter no of row:-"))
+# col=int(input("enter no of colomn:-"))
+# matrix=[]
 
-for i in range(row):
-    lst=[]
-    for j in range(col):
-        items=int(input(f"Enter the items for {i,j}"))
-        lst.append(items)
-    matrix.append(lst)
+# for i in range(row):                    
+#     lst=[]
+#     for j in range(col):
+#         items=int(input(f"Enter the items for {i,j}"))
+#         lst.append(items)
+#     matrix.append(lst)
 
-for i in range(row):
-    print(matrix[i])
+# for i in range(row):
+#     for j in range(col):
+#         print(matrix[i][j], end=" ")
+#     print()
 
 
 # [---------------------------------------------------------]
+
