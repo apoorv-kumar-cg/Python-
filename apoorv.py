@@ -1,6 +1,10 @@
-nums = [2, 7, 11, 15]
-target = 9
+def find_primes(first_num, second_num):
+ 
+    
+   
+    start = min(first_num, second_num)
+    end = max(first_num, second_num)
+    print(start)
+    print(end)
 
-i=0
-if nums[i]+nums[i+1]== 9:
-    print([i],[i+1])
+find_primes(111,1111)

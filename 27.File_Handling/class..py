@@ -1,0 +1,1 @@
+file=open("","r",encoding="utf-8")
