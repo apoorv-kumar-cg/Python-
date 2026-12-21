@@ -92,8 +92,83 @@
 
 # [========================================================================]
 
-import csv
-with open("Python-/27.File_Handling/data.csv","r",encoding="utf-8",newline="") as  file:
-    read=csv.DictReader(file)
-    for i in read:
-        print(i)
+# import csv
+# with open("Python-/27.File_Handling/data.csv","r",encoding="utf-8",newline="") as  file:
+#     read=csv.DictReader(file)
+#     for i in read:
+#         print(i)
+
+# [========================================================================]
+
+
+# syntax of write json
+
+# json.dump(data,filr,indent=4,ensure_ascii=False)
+
+
+# import json
+
+# student={"name":"Apoorv","class":"Lab-4","Passed":True}
+# with open("Python-/27.File_Handling/student.json","w",encoding="utf-8") as file:
+#     json.dump(student,file,indent=4,ensure_ascii=False)
+
+# [========================================================================]
+
+# import json
+# with open("Python-/27.File_Handling/student.json","r",encoding="utf-8")as file:
+#     student=json.load(file)
+
+# print(student[0]["name"])
+
+# for i in student:
+#     if i["marks"]>=80:
+#         print(i["name"],i["marks"])
+
+# [========================================================================]
+
+
+# [Impoting data json to csv]
+
+import json,csv
+
+with open("Python-/27.File_Handling/student.json","r",encoding="utf-8") as jsonfile:
+    data=json.load(jsonfile)
+    # print(data)
+    first_row=[]
+    remaining_row=[]
+    for i in data[0]:
+        first_row.append(i)
+    # print(first_row)
+    for j in data:
+        val=[]
+        for k in j.values():
+            val.append(k)
+        remaining_row.append(val)
+        # print(remaining_row)
+
+
+with open("Python-/27.File_Handling/data.csv","w",encoding="utf-8",newline="") as csvfile:
+    write=csv.writer(csvfile)
+    write.writerow(first_row)
+    write.writerows(remaining_row)
+
+# [========================================================================]
+
+# import csv,json
+
+# with open("Python-/27.File_Handling/student.json","r",encoding="utf-8") as jsonfile:
+#     data=json.load(jsonfile)
+#     all_row=[]
+#     all_row.append(data[0].keys())
+#     # print(all_row)
+#     for j in data:
+#         # print(j)
+#         all_row.append(j.values())
+#     # print(all_row)
+
+
+# with open("Python-/27.File_Handling/data.csv","w",encoding="utf-8",newline="") as csvfile:
+#     write=csv.writer(csvfile)
+#     write.writerows(all_row)
+
+# [========================================================================]

@@ -1,6 +1,5 @@
-{
-  "name": "Ravi",
-  "marks": [80, 90],
-  "passed": true,
-  "remark": null
-}
+[
+    {"name": "Ravi", "marks": 80},
+    {"name": "Neha", "marks": 90},
+    {"name": "Amit", "marks": 70}
+]
