@@ -10,4 +10,4 @@ with open("Python-/27.File_Handling/CSV_JSON_assignment/problem.14/results.json"
             val=[]
             for k in j.values():
                 val.append(k)
-            print(val)
+            print(val)               
